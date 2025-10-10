@@ -51,7 +51,7 @@
           <h1 class="display-5 mb-3"> Building interactive <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">ML-driven systems</span> for  <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">large-scale scientific data</span></h1>
           <p class="subtle mb-4">Graduate Research Assistant @ SCI Institute, University of Utah</p>
           <div class="d-flex gap-2 flex-wrap">
-            <a class="btn btn-brand btn-lg" href="#projects"><i class="bi bi-boxes"></i> See Projects</a>
+            <!-- <a class="btn btn-brand btn-lg" href="#projects"><i class="bi bi-boxes"></i> See Projects</a> -->
             <a class="btn btn-ghost btn-lg" href="mailto:aashishpanta0@gmail.com"><i class="bi bi-envelope"></i> Email</a>
               <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/aashishpanta/" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
               <a class="btn btn-ghost btn-lg" href="https://scholar.google.com/citations?user=aAHpj48AAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><i class="fa-brands fa-google-scholar"></i> Google Scholar</a>
@@ -60,10 +60,16 @@
         </div>
         <div class="col-lg-5 text-center reveal">
           <div class="card p-4 hover-card" style="border-radius:1.25rem; overflow:hidden">
-            <h5 class="mb-3">Highlights</h5>
+            <!-- Large profile image (replace assets/* with your optimized images) -->
+            <picture>
+              <source type="image/webp" srcset="assets/profile-800.webp 800w, assets/headshot.jpeg 400w" sizes="(min-width:992px) 360px, 180px">
+              <img src="assets/headshot.jpeg" alt="Headshot portrait" class="profile-photo img-fluid mx-auto d-block" width="360" height="360" loading="lazy" decoding="async">
+            </picture>
+
+            <h5 class="mt-3 mb-1">Highlights</h5>
             <ul class="text-start subtle mb-0" style="list-style:none; padding-left:0">
               <li class="mb-2"><i class="bi bi-check2-circle"></i> LDAV 2024 Best Paper Award</li>
-              <li class="mb-2"><i class="bi bi-check2-circle"></i> SCALE Challenge 2025 Finalist</li>
+              <li class="mb-2"><i class="bi bi-check2-circle"></i> CCGRID SCALE Challenge 2025 Finalist</li>
               <li class="mb-2"><i class="bi bi-check2-circle"></i> NASA JPL + NCAR collaborations</li>
               <li class="mb-0"><i class="bi bi-check2-circle"></i> ML and Azure AI Services</li>
             </ul>
@@ -81,7 +87,7 @@
           <div class="card p-4 hover-card">
             <h2 class="section-title mb-3">About</h2>
 <p>I am a fourth-year Ph.D. student in the Data Management and Analysis Track at the University of Utah, where my research focuses on developing interactive and scalable systems for large-scale scientific datasets. 
-    I design ML-driven workflows that combine intelligent automation, efficient storage, and interactive analysis to make massive datasets easier to explore and understand.</p>
+    I design ML-driven workflows that combine intelligent automation, efficient storage, and interactive analysis to make massive datasets easier to visualize, analyze and understand.</p>
             <div class="d-flex gap-2 flex-wrap mt-2 tags">
               <span class="chip"><i class="bi bi-diagram-3"></i> Multiresolution</span>
               <span class="chip"><i class="bi bi-hdd-network"></i> Data Fabric</span>
@@ -93,10 +99,20 @@
         <div class="col-lg-4">
           <div class="card p-4 hover-card">
             <h2 class="section-title mb-3">Contact</h2>
+            <div class="d-flex align-items-center mb-3">
+              <picture>
+                <source type="image/webp" srcset="assets/headshot.jpeg 200w">
+                <img src="assets/headshot.jpeg" alt="Headshot portrait" class="profile-photo-sm me-3" width="84" height="84" loading="lazy" decoding="async">
+              </picture>
+              <div>
+                <strong class="d-block">Aashish Panta</strong>
+                <small class="subtle">Graduate Research Assistant · University of Utah</small>
+              </div>
+            </div>
             <ul class="list-unstyled mb-0">
               <li class="mb-2"><i class="bi bi-envelope-open"></i> <a class="link-light" href="mailto:aashishpanta0@gmail.com">aashishpanta0@gmail.com</a></li>
               <li class="mb-2"><i class="bi bi-geo"></i> Salt Lake City, UT</li>
-              <li class="mb-2"><i class="bi bi-linkedin"></i> <a class="link-light" target="_blank" href="https://linkedin.com/in/aashishpanta">linkedin.com/in/aashishpanta</a> &nbsp</li> 
+              <li class="mb-2"><i class="bi bi-linkedin"></i> <a class="link-light" target="_blank" href="https://linkedin.com/in/aashishpanta">linkedin.com/in/aashishpanta</a>  </li>
               <li><i class="bi bi-github"></i> <a class="link-light" target="_blank" href="https://github.com/aashishpanta0">github.com/aashishpanta0</a></li>
             </ul>
           </div>

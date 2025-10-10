@@ -79,6 +79,31 @@ footer{border-top:1px solid var(--border)}
 @media (max-width: 768px){
   .hero{padding:6rem 0 3rem}
 }
+
+/* profile images */
+.profile-photo {
+  width: 100%;
+  max-width: 360px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 6px solid color-mix(in oklab, var(--card) 70%, transparent);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  display: block;
+  margin: 0 auto;
+}
+.profile-photo-sm {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 2px solid var(--border);
+  display: inline-block;
+}
+@media (max-width: 767px) {
+  .profile-photo { max-width: 240px; height: 240px; }
+  .profile-photo-sm { width: 64px; height: 64px; }
+}
 :root{
   --bg:#0b0d10;        /* page background */
   --card:#12151a;      /* card background */
