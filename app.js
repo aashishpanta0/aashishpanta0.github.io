@@ -60,3 +60,28 @@ function toast(msg){
   });
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
+
+// Experience section expand/collapse
+(() => {
+  document.querySelectorAll('.experience-item').forEach(item => {
+    const toggle = item.querySelector('.experience-toggle');
+    const details = item.querySelector('.experience-details');
+    
+    item.addEventListener('click', (e) => {
+      // Don't toggle if clicking on a link inside
+      if (e.target.tagName === 'A') return;
+      
+      const isExpanded = details.style.display !== 'none';
+      
+      if (isExpanded) {
+        details.style.display = 'none';
+        toggle.style.transform = 'rotate(0deg)';
+        item.classList.remove('expanded');
+      } else {
+        details.style.display = 'block';
+        toggle.style.transform = 'rotate(180deg)';
+        item.classList.add('expanded');
+      }
+    });
+  });
+})();

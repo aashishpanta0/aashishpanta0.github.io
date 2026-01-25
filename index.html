@@ -28,11 +28,11 @@
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="nav">
         <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
           <li class="nav-item"><a class="nav-link" id="view-pdf-link" href="#">View PDF</a></li>
@@ -48,7 +48,7 @@
       <div class="row align-items-center g-4">
           <div class="col-lg-7 reveal">
           <span class="chip mb-3"><i class="bi bi-geo-alt"></i>&nbsp;Salt Lake City, UT</span>
-          <h1 class="display-5 mb-3"> Building interactive <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">ML-driven systems</span> for  <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">large-scale scientific data</span></h1>
+          <h1 class="display-5 mb-3"> Building Accessible <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">ML-driven systems</span> for  <span style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">large-scale scientific data</span></h1>
           <p class="subtle mb-4">Graduate Research Assistant @ SCI Institute, University of Utah</p>
           <div class="d-flex gap-2 flex-wrap">
             <!-- <a class="btn btn-brand btn-lg" href="#projects"><i class="bi bi-boxes"></i> See Projects</a> -->
@@ -87,6 +87,19 @@
   </section>
 
   <main class="container pb-5">
+    <!-- HIGHLIGHTS -->
+    <section id="highlights" class="mb-5 reveal">
+      <div class="card p-4 hover-card">
+        <h2 class="section-title mb-3">Highlights</h2>
+        <ul class="list-unstyled mb-0">
+          <li class="mb-2"><i class="bi bi-check2-circle"></i> LDAV 2024 Best Paper Award</li>
+          <li class="mb-2"><i class="bi bi-check2-circle"></i> CCGRID SCALE Challenge 2025 Finalist</li>
+          <li class="mb-2"><i class="bi bi-check2-circle"></i> NASA JPL + NCAR collaborations</li>
+          <li class="mb-0"><i class="bi bi-check2-circle"></i> ML and Azure AI Services</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- ABOUT -->
     <section id="about" class="mb-5 reveal">
       <div class="row g-4">
@@ -104,25 +117,16 @@
           </div>
         </div>
         <div class="col-lg-4">
-          <div class="card p-4 hover-card">
-            <h2 class="section-title mb-3">Highlights</h2>
-            <!-- <div class="d-flex align-items-center mb-3">
-              <picture>
-                <source type="image/webp" srcset="assets/headshot.jpeg 200w">
-                <img src="assets/headshot.jpeg" alt="Headshot portrait" class="profile-photo-sm me-3" width="84" height="84" loading="lazy" decoding="async">
-              </picture>
-              <div>
-                <strong class="d-block">Aashish Panta</strong>
-                <small class="subtle">Graduate Research Assistant · University of Utah</small>
-              </div>
-            </div> -->
-            <ul class="list-unstyled mb-0">
-                              <li class="mb-2"><i class="bi bi-check2-circle"></i> LDAV 2024 Best Paper Award</li>
-              <li class="mb-2"><i class="bi bi-check2-circle"></i> CCGRID SCALE Challenge 2025 Finalist</li>
-              <li class="mb-2"><i class="bi bi-check2-circle"></i> NASA JPL + NCAR collaborations</li>
-              <li class="mb-0"><i class="bi bi-check2-circle"></i> ML and Azure AI Services</li>
-              
-            </ul>
+          <div class="card p-4 hover-card" id="education">
+            <h2 class="section-title mb-3">Education</h2>
+            <div class="mb-3">
+              <strong>The University of Utah</strong><br>
+              Salt Lake City, UT — Ph.D. Computer Science <span class="subtle">(Aug 2022 – Present)</span>
+            </div>
+            <div>
+              <strong>The University of Mississippi</strong><br>
+              University, MS — BS Computer Science, GPA: 3.84 <span class="subtle">(Aug 2017 – Apr 2021)</span>
+            </div>
           </div>
         </div>
       </div>
@@ -136,12 +140,17 @@
           <div class="row g-4">
             <!-- NCAR -->
             <div class="col-12">
-              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3">
+              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3 experience-item" style="cursor: pointer;">
                 <div class="t-dot mt-2"></div>
-                <div>
-                  <h5 class="mb-1">NSF NCAR — Visiting Scholar <span class="subtle">(Sep 2025)</span></h5>
-                  <p class="subtle mb-2">Boulder, CO</p>
-                  <ul class="mb-0">
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="mb-1">NSF NCAR — Visiting Scholar <span class="subtle">(Sep 2025)</span></h5>
+                      <p class="subtle mb-0">Boulder, CO</p>
+                    </div>
+                    <i class="bi bi-chevron-down experience-toggle ms-2" style="transition: transform 0.3s ease;"></i>
+                  </div>
+                  <ul class="mb-0 experience-details" style="display: none; margin-top: 0.75rem;">
                     <li>Built interactive dashboards for NCAR RDA to explore petabyte-scale climate datasets without lossy resampling.</li>
                     <li>Deployed scalable notebooks and dashboards on CISL CIRRUS for CESM2-LENS & ERA5 (NetCDF/Zarr).</li>
                     <li>Optimized ingestion pipelines for reproducible, scientist-friendly deployments.</li>
@@ -151,12 +160,17 @@
             </div>
             <!-- JPL ML -->
             <div class="col-12">
-              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3">
+              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3 experience-item" style="cursor: pointer;">
                 <div class="t-dot mt-2"></div>
-                <div>
-                  <h5 class="mb-1">NASA JPL — Machine Learning Intern <span class="subtle">(Jun 2025 – Aug 2025)</span></h5>
-                  <p class="subtle mb-2">Pasadena, CA</p>
-                  <ul class="mb-0">
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="mb-1">NASA JPL — Machine Learning Intern <span class="subtle">(Jun 2025 – Aug 2025)</span></h5>
+                      <p class="subtle mb-0">Pasadena, CA</p>
+                    </div>
+                    <i class="bi bi-chevron-down experience-toggle ms-2" style="transition: transform 0.3s ease;"></i>
+                  </div>
+                  <ul class="mb-0 experience-details" style="display: none; margin-top: 0.75rem;">
                     <li>Developed a unified AI framework for Earth Science Intelligence (RAG + LLMs).</li>
                     <li>Built a climate data assistant, multi-model comparison UI, voice-enabled dashboards, and AI debate tooling.</li>
                     <li>Deployed on Azure (Blob, AI Search, Foundry, Whisper) with scalable, reproducible pipelines.</li>
@@ -166,12 +180,17 @@
             </div>
             <!-- ViSOAR -->
             <div class="col-12">
-              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3">
+              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3 experience-item" style="cursor: pointer;">
                 <div class="t-dot mt-2"></div>
-                <div>
-                  <h5 class="mb-1">ViSOAR LLC — Software Engineer <span class="subtle">(Apr 2023 – Present)</span></h5>
-                  <p class="subtle mb-2">Salt Lake City, UT</p>
-                  <ul class="mb-0">
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="mb-1">ViSOAR LLC — Software Engineer <span class="subtle">(Apr 2023 – Present)</span></h5>
+                      <p class="subtle mb-0">Salt Lake City, UT</p>
+                    </div>
+                    <i class="bi bi-chevron-down experience-toggle ms-2" style="transition: transform 0.3s ease;"></i>
+                  </div>
+                  <ul class="mb-0 experience-details" style="display: none; margin-top: 0.75rem;">
                     <li>Migrated backend from SQLite to MongoDB (Atlas), refactoring API/ORM for scalability.</li>
                     <li>Integrated Panel/Bokeh dashboards and Jupyter into the product for large-scale analytics.</li>
                   </ul>
@@ -180,12 +199,17 @@
             </div>
             <!-- JPL Eng -->
             <div class="col-12">
-              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3">
+              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3 experience-item" style="cursor: pointer;">
                 <div class="t-dot mt-2"></div>
-                <div>
-                  <h5 class="mb-1">NASA JPL — Software Engineer Intern <span class="subtle">(Jun 2023 – Aug 2023)</span></h5>
-                  <p class="subtle mb-2">Pasadena, CA</p>
-                  <ul class="mb-0">
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="mb-1">NASA JPL — Software Engineer Intern <span class="subtle">(Jun 2023 – Aug 2023)</span></h5>
+                      <p class="subtle mb-0">Pasadena, CA</p>
+                    </div>
+                    <i class="bi bi-chevron-down experience-toggle ms-2" style="transition: transform 0.3s ease;"></i>
+                  </div>
+                  <ul class="mb-0 experience-details" style="display: none; margin-top: 0.75rem;">
                     <li>Improved Mars 2020 rover trending analytics; added fault proximity statistics & bug fixes.</li>
                     <li>Optimized backprocessing to meaningfully cut end-to-end runtime.</li>
                   </ul>
@@ -194,11 +218,16 @@
             </div>
             <!-- SCI -->
             <div class="col-12">
-              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3">
+              <div class="card hover-card p-3 d-flex flex-row align-items-start gap-3 experience-item" style="cursor: pointer;">
                 <div class="t-dot mt-2"></div>
-                <div>
-                  <h5 class="mb-1">SCI Institute, University of Utah — Graduate Research Assistant <span class="subtle">(Aug 2021 – Present)</span></h5>
-                  <ul class="mb-0">
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <h5 class="mb-1">SCI Institute, University of Utah — Graduate Research Assistant <span class="subtle">(Aug 2021 – Present)</span></h5>
+                    </div>
+                    <i class="bi bi-chevron-down experience-toggle ms-2" style="transition: transform 0.3s ease;"></i>
+                  </div>
+                  <ul class="mb-0 experience-details" style="display: none; margin-top: 0.75rem;">
                     <li>Co-developing cyberinfrastructure for on-the-fly visualization & analytics from TB–PB data.</li>
                     <li>Advancing progressive streaming, compression, and automated reduction with national labs.</li>
                   </ul>
@@ -287,6 +316,7 @@
               <div class="card-body">
                 <h6 class="text-uppercase subtle">Peer-Reviewed Journal</h6>
                 <ol class="mb-0">
+                  <li><strong><a href="#" target="_blank">Expanding Access to Science Participation: A FAIR Framework for Petascale Data Visualization and Analytics</strong> — Dec 2025. <strong>A. Panta</strong>, A. Sahistan, X. Huang, A. A. Gooch, G. Scorzelli, H. Torres, P. Klein, G. A. Ovando-Montejo, P. Lindstrom, V. Pascucci.</a></li>
                   <li href="https://ieeexplore.ieee.org/document/10505129"><strong><a href="https://ieeexplore.ieee.org/document/10505129" target="_blank">"Enhancing Scientific Research with FAIR Digital Objects in the National Science Data Fabric</strong> — Sep 2023. M. Taufer, H. Martinez, J. Luettgau, L. Whitnah, G. Scorzelli, P. Newell, <strong>A. Panta</strong>, P.-T. Bremer, D. Fils, C. R. Kirkpatrick, and V. Pascucci. <em>Computing in Science & Engineering</em>, 25(5), 39–47.</a></li>
                 </ol>
               </div>
@@ -298,6 +328,7 @@
                 <h6 class="text-uppercase subtle">Peer-Reviewed Conferences</h6>
                 <ol class="mb-0">
                   <li><strong><a href="https://arxiv.org/abs/2509.09888" target="_blank"> Data for Power Systems Applications: Lessons in Reusing Wildfire Smoke Data for Solar PV Studies</strong> — Aug 2025. A. Salinas, I. Sohail, V. Pascucci, P. Stefanakis, S. Amjad, <strong>A. Panta</strong>, et al. (HICSS 2026, To appear)</a></li>
+                  <li><strong><a href="#" target="_blank">Large Data Acquisition and Analytics at Synchrotron Radiation Facilities</strong> — 2025. <strong>A. Panta</strong>, G. Scorzelli, A. Gooch, W. Sun, K. Shanks, S. Sarker, D. Bougie, K. Soloway, R. Verberg, T. Berman, G. Tarcea, J. Allison, M. Taufer, V. Pascucci. (IEEE Big Data 2025)</a></li>
                   <li><strong><a href="https://ieeexplore.ieee.org/abstract/document/10767643" target="_blank"> Visualization and Analytics of Petascale Data: Equity as a Tide that Lifts All Boats</strong> — Oct 2024. <strong>A. Panta</strong>, X. Huang, N. McCurdy, et al. (LDAV 2024)</a></li>
                 </ol>
               </div>
@@ -336,23 +367,10 @@
       </div>
     </section>
 
-    <!-- EDUCATION / SKILLS / AWARDS -->
-    <section class="mb-5 reveal" id="education">
+    <!-- SKILLS / AWARDS -->
+    <section class="mb-5 reveal">
       <div class="row g-4">
-        <div class="col-lg-4">
-          <div class="card p-4 h-100 hover-card">
-            <h2 class="section-title mb-3">Education</h2>
-            <div class="mb-3">
-              <strong>The University of Utah</strong><br>
-              Salt Lake City, UT — Ph.D. Computer Science <span class="subtle">(Aug 2022 – Present)</span>
-            </div>
-            <div>
-              <strong>The University of Mississippi</strong><br>
-              University, MS — BS Computer Science, GPA: 3.84 <span class="subtle">(Aug 2017 – Apr 2021)</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4" id="skills">
+        <div class="col-lg-6" id="skills">
           <div class="card p-4 h-100 hover-card">
             <h2 class="section-title mb-3">Skills</h2>
             <p class="mb-2"><strong>Web</strong>: React, Node/Express, MongoDB, MySQL, HTML5, CSS</p>
@@ -360,7 +378,7 @@
             <p class="mb-0"><strong>Languages & Services</strong>: Python, Azure, PHP, SQL, JavaScript, Git</p>
           </div>
         </div>
-        <div class="col-lg-4" id="awards">
+        <div class="col-lg-6" id="awards">
           <div class="card p-4 h-100 hover-card">
             <h2 class="section-title mb-3">Honors & Awards</h2>
             <ul class="mb-0">

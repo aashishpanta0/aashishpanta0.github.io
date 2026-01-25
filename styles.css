@@ -80,6 +80,20 @@ footer{border-top:1px solid var(--border)}
   .hero{padding:6rem 0 3rem}
 }
 
+/* Experience expand/collapse */
+.experience-item .experience-details {
+  transition: opacity 0.3s ease, max-height 0.3s ease;
+  overflow: hidden;
+}
+.experience-toggle {
+  color: var(--muted);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+.experience-item:hover .experience-toggle {
+  color: var(--brand);
+}
+
 /* profile images */
 .profile-photo {
   width: 100%;
@@ -184,4 +198,18 @@ footer{border-top:1px solid var(--border)}
 /* PDF iframe height on mobile */
 @media (max-width: 768px){
   .hero{padding:6rem 0 3rem}
+}
+
+/* Experience expand/collapse */
+.experience-item .experience-details {
+  transition: opacity 0.3s ease, max-height 0.3s ease;
+  overflow: hidden;
+}
+.experience-toggle {
+  color: var(--muted);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+.experience-item:hover .experience-toggle {
+  color: var(--brand);
 }
