@@ -486,6 +486,11 @@
           <div class="col-md-8">
             <!-- Replace YOUR_FORM_ID with your Formspree form ID from https://formspree.io -->
             <form id="contact-form" class="row g-3" action="https://formspree.io/f/mojezopd" method="POST">
+              <!-- Honeypot: hidden from users, bots often fill it. Leave empty. -->
+              <div class="col-12" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+                <label for="contact-website">Website</label>
+                <input type="text" id="contact-website" name="_gotcha" tabindex="-1" autocomplete="off"/>
+              </div>
               <div class="col-md-6">
                 <label class="form-label subtle" for="contact-name">Name</label>
                 <input id="contact-name" name="name" required class="form-control" placeholder="Your name"/>

@@ -55,6 +55,13 @@ function toast(msg){
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    const honeypot = form.querySelector('input[name="_gotcha"]');
+    if (honeypot && honeypot.value.trim() !== '') {
+      toast("Thanks! I'll get back to you shortly.");
+      form.reset();
+      return;
+    }
+
     const action = form.getAttribute('action');
     if (!action || action.includes('YOUR_FORM_ID')) {
       toast('Set your Formspree form ID in the form action. See https://formspree.io');
