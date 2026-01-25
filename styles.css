@@ -24,8 +24,9 @@ a:not(.btn):hover{color:color-mix(in oklab, var(--text) 85%, var(--brand)); text
 .link-light{color:var(--text)!important}
 
 /* Nav */
-.nav-link{color:var(--muted)}
-.nav-link.active, .nav-link:hover{color:var(--text)}
+.navbar .nav-link{color:var(--muted)!important}
+.navbar .nav-link:hover{color:var(--brand)!important}
+.navbar .nav-link.active{color:var(--brand)!important; font-weight:600}
 .navbar{backdrop-filter:saturate(180%) blur(12px); background:var(--nav)!important; border-bottom:1px solid var(--border)}
 
 /* Buttons */
@@ -144,8 +145,9 @@ a:not(.btn):hover{color:color-mix(in oklab, var(--text) 85%, var(--brand)); text
 .link-light{color:var(--text)!important}
 
 /* Nav */
-.nav-link{color:var(--muted)}
-.nav-link.active, .nav-link:hover{color:var(--text)}
+.navbar .nav-link{color:var(--muted)!important}
+.navbar .nav-link:hover{color:var(--brand)!important}
+.navbar .nav-link.active{color:var(--brand)!important; font-weight:600}
 .navbar{backdrop-filter:saturate(180%) blur(12px); background:var(--nav)!important; border-bottom:1px solid var(--border)}
 
 /* Buttons */
