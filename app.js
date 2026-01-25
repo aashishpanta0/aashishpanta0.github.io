@@ -47,6 +47,47 @@ function toast(msg){
   bootstrap.Toast.getOrCreateInstance(el, {delay: 2400}).show();
 }
 
+// Contact form – submit via Formspree (AJAX), show toast, reset
+(() => {
+  const form = document.getElementById('contact-form');
+  const submitBtn = document.getElementById('contact-submit');
+  if (!form || !submitBtn) return;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const action = form.getAttribute('action');
+    if (!action || action.includes('YOUR_FORM_ID')) {
+      toast('Set your Formspree form ID in the form action. See https://formspree.io');
+      return;
+    }
+
+    const origText = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-1" role="status"></span> Sending…';
+
+    try {
+      const res = await fetch(action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+      const data = await res.json().catch(() => ({}));
+
+      if (res.ok && !data.error) {
+        toast("Thanks! I'll get back to you shortly.");
+        form.reset();
+      } else {
+        toast(data.error || 'Something went wrong. Try emailing directly.');
+      }
+    } catch (err) {
+      toast('Network error. Try emailing directly.');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = origText;
+    }
+  });
+})();
+
 // Fancy card hover parallax
 (() => {
   document.querySelectorAll('.hover-card').forEach(card=>{

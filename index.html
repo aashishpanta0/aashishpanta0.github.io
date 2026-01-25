@@ -484,21 +484,22 @@
         <h2 class="section-title mb-3">Get in touch</h2>
         <div class="row g-3">
           <div class="col-md-8">
-            <form class="row g-3" onsubmit="toast('Thanks! I\'ll get back to you shortly.'); this.reset(); return false;">
+            <!-- Replace YOUR_FORM_ID with your Formspree form ID from https://formspree.io -->
+            <form id="contact-form" class="row g-3" action="https://formspree.io/f/mojezopd" method="POST">
               <div class="col-md-6">
-                <label class="form-label subtle">Name</label>
-                <input required class="form-control" placeholder="Your name"/>
+                <label class="form-label subtle" for="contact-name">Name</label>
+                <input id="contact-name" name="name" required class="form-control" placeholder="Your name"/>
               </div>
               <div class="col-md-6">
-                <label class="form-label subtle">Email</label>
-                <input required type="email" class="form-control" placeholder="name@example.com"/>
+                <label class="form-label subtle" for="contact-email">Email</label>
+                <input id="contact-email" name="email" required type="email" class="form-control" placeholder="name@example.com"/>
               </div>
               <div class="col-12">
-                <label class="form-label subtle">Message</label>
-                <textarea required class="form-control" rows="4" placeholder="Say hello…"></textarea>
+                <label class="form-label subtle" for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" required class="form-control" rows="4" placeholder="Say hello…"></textarea>
               </div>
               <div class="col-12">
-                <button class="btn btn-brand"><i class="bi bi-send"></i> Send</button>
+                <button type="submit" class="btn btn-brand" id="contact-submit"><i class="bi bi-send"></i> Send</button>
               </div>
             </form>
           </div>
